@@ -1,6 +1,6 @@
 <div align="center">
   
-# ⚡ ONDŘEJ HLAVAC  
+# ⚡ ONDREJ HLAVAC  
 ### *Sales → Product → AI → coding my own demos (yeah, life escalated quickly)*
 
 **I still do sales.**  
@@ -22,7 +22,7 @@ Just vibing with TypeScript and caffeine.
 
 ---
 
-# 😂 THE HONEST BIO
+# THE HONEST BIO
 
 I’m a sales guy who discovered that learning to code lets you win deals faster  
 (because nothing impresses a customer like saying  
@@ -32,13 +32,7 @@ and then actually doing it).
 Now I live in the uncanny valley between **talking about software**  
 and **accidentally becoming the person who writes it**.
 
-It's a weird combo, but it works:
-
-- Sales me: “We can absolutely deliver that.”  
-- Developer me: “Bro.”  
-- Product me: “Fine, I’ll spec it.”  
-- AI me: “Move, I’ll rewrite the whole workflow.”  
-
+It's a weird combo, but it works.
 ---
 
 # 🧠 MY HYBRID SKILLSET  
@@ -61,8 +55,8 @@ It's a weird combo, but it works:
 
 ---
 
-# 🔧 RANDOMIZED TECH STACK  
-### *(the stuff I vibe-code with)*
+# 🔧 TECH STACK  
+### *(the stuff I code with)*
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
@@ -98,14 +92,9 @@ Stress levels: also extreme.
 
 ---
 
-# 📊 LANGUAGE CARD  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=OndrejHlavacc&layout=compact&theme=transparent)
-
----
-
 <div align="center">
 
-# 🌍 CONNECT  
+# 🌍 CONNECT ON LINKEDIN 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ondrej-hlavac/)
 
 **If you need someone who can sell it AND build it…  
